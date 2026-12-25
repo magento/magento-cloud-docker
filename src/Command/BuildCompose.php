@@ -117,12 +117,12 @@ class BuildCompose extends Command
                 Source\CliSource::OPTION_EXPOSE_DB_QUOTE_PORT,
                 null,
                 InputOption::VALUE_REQUIRED,
-                'Expose port for DB sales'
+                'Expose port for DB quote'
             )->addOption(
                 Source\CliSource::OPTION_EXPOSE_DB_SALES_PORT,
                 null,
                 InputOption::VALUE_REQUIRED,
-                'Expose port for DB quote'
+                'Expose port for DB sales'
             )->addOption(
                 Source\CliSource::OPTION_WITH_ENTRYPOINT,
                 null,
@@ -227,7 +227,7 @@ class BuildCompose extends Command
                 Source\CliSource::OPTION_SET_DOCKER_HOST_XDEBUG,
                 null,
                 InputOption::VALUE_NONE,
-                'Deprecated option to resolve host.docker.internal on Linux. Did nothing at the moment'
+                'Deprecated option to resolve host.docker.internal on Linux. Does nothing at the moment'
             )->addOption(
                 Source\CliSource::OPTION_NGINX_WORKER_PROCESSES,
                 null,

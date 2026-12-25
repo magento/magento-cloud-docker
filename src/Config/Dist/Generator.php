@@ -78,7 +78,7 @@ class Generator
 
     /**
      * Create docker/config.php.dist and docker/config.env files
-     * generate MAGENTO_CLOUD_RELATIONSHIPS according to services enablements.
+     * generate MAGENTO_CLOUD_RELATIONSHIPS according to enabled services.
      *
      * @param Config $config
      * @throws ConfigurationMismatchException
@@ -101,7 +101,7 @@ class Generator
     }
 
     /**
-     * Generates MAGENTO_CLOUD_RELATIONSHIPS with credentials depends on enabled services.
+     * Generates MAGENTO_CLOUD_RELATIONSHIPS with credentials depending on enabled services.
      *
      * @param Config $config
      * @return array
@@ -116,7 +116,7 @@ class Generator
     }
 
     /**
-     * Formats and save configuration to config.php.dist file.
+     * Formats and saves configuration to config.php.dist file.
      *
      * @param string $filePath
      * @param array $config
